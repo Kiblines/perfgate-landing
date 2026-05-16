@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  background-color: #0a0a0b;
+  color: #e8e8ea;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(124, 106, 255, 0.35);
+  color: #ffffff;
+}
+
+/* Pretty scrollbar in the comment preview */
+.gh-preview::-webkit-scrollbar { width: 6px; height: 6px; }
+.gh-preview::-webkit-scrollbar-track { background: transparent; }
+.gh-preview::-webkit-scrollbar-thumb { background: #30363d; border-radius: 3px; }
